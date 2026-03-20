@@ -1,0 +1,17 @@
+{
+  "configs": [
+    {
+      "isp": "Vodafone",
+      "host": "v.whatsapp.net",
+      "server": "de1.boudy-server.net",
+      "port": "443"
+    },
+    {
+      "isp": "WE",
+      "host": "c.whatsapp.net",
+      "server": "sg1.boudy-server.net",
+      "port": "80"
+    }
+  ],
+  "message": "تم تحديث كونفجات البابا بنجاح يقلبي 🚀"
+}
